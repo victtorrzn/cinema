@@ -11,27 +11,6 @@
         <h2>Onde cada sessâo é uma aventura</h2>
     </div>
     <div class = "conteudo">
-        <div class="coluna">
-            <h2>Painel Admin</h2>
-
-            <h3>Usuários</h3>
-            <table class="tabela">
-                <tr>
-                    <th>id</th>
-                    <th>nome</th>
-                    <th>login</th>
-                    <th>tipo</th>
-                </tr>
-                {% for u in usuarios_bd %}
-                <tr>
-                    <td>{{ u.id }}</td>
-                    <td>{{ u.nome }}</td>
-                    <td>{{ u.login }}</td>
-                    <td>{{ u.tipo }}</td>
-                </tr>
-                {% endfor %}
-            </table>
-
 
             <h3>Filmes</h3>
             {% for f in filmes %}
@@ -62,6 +41,6 @@
             <br><br>
             <a href="/sair">sair</a>
         </div>
-    </div>
+    git
 </body>
 </html>
