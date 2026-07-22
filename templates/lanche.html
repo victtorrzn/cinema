@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>sistema do popcine</title>
+    <link rel="stylesheet" href="../static/css/lanche.css">
+</head>
+<body class = "body">
+    <div class = "topo">
+        <h1>POP-CINE</h1>
+        <h2>Onde cada sessâo é uma aventura</h2>
+    </div>
+    <div class = 'conteudo'>
+        <p>Comprar lanche</p>
+            <div class="conteudo">
+        <div class="container">
+            <h3>Escolha seu lanche</h3>
+
+            <form action="/finalizarcompra" method="post">
+                <div>
+                    <img src="../static/imagens/pipoca.jpg" width="100">
+                    <input type="checkbox" name="lanches" value="pipoca"> Pipoca
+                </div>
+
+                <div>
+                    <img src="../static/imagens/cq.jpg" width="100">
+                    <input type="checkbox" name="lanches" value="cachorro_quente"> Cachorro Quente
+                </div>
+
+                <div>
+                    <img src="../static/imagens/choco.jpg" width="100">
+                    <input type="checkbox" name="lanches" value="chocolate"> Chocolate
+                </div>
+
+                <div>
+                    <img src="../static/imagens/refri.jpg" width="100">
+                    <input type="checkbox" name="lanches" value="refrigerante"> Refrigerante
+                </div>
+
+                <br>
+                <button type="submit">Comprar</button>
+            </form>
+            </div>
+        </div>
+
+</body>
+</html>

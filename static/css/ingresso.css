@@ -1,0 +1,29 @@
+.topo{
+text-align:center;
+color:black;
+background-color:#B22222;
+}
+
+.body{
+background-color:black;
+color:white;
+}
+.conteudo {
+    text-align: center;
+
+    width: 99%;
+    height: 800px;
+    padding-left: 1%;
+   text-color:white;
+}
+.coluna{
+
+    margin-top: 15px;
+    border: 2px solid #555555;
+    border-radius: 25px;
+    margin-left: 35%;
+    width: 25%;
+    height: 500px;
+    background-color: #444444;
+    color: white;
+}

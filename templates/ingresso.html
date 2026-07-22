@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>sistema do popcine</title>
+    <link rel="stylesheet" href="../static/css/ingresso.css">
+</head>
+<body class = "body">
+    <div class = "topo">
+        <h1>POP-CINE</h1>
+        <h2>Onde cada sessâo é uma aventura</h2>
+    </div>
+    <div class = "conteudo">
+
+        <br><br>
+        <div class=" coluna">
+            <form action="/compraringresso" method="post">
+                <h2>Lista de filmes</h2>
+                {% for f in lista %}
+                    <input type="radio" name="nomefilme" value="{{f}}" checked>
+                    <label>{{f}}</label><br>
+                {% endfor %}
+                <br>
+                <h2>Lista de poltronas</h2>
+                 {% for p in poltronas %}
+                    <input type="radio" name="poltronas" value="{{p}}" checked>
+                    <label>{{p}}</label><br>
+                {% endfor %}
+                <br>
+                <button type="submit">Comprar</button>
+            </form>
+        </div>
+
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>POP-CINE - Nota de Compra</title>
+    <link rel="stylesheet" href="../static/css/notacompra.css">
+</head>
+<body class="body">
+    <div class="topo">
+        <h1>POP-CINE</h1>
+        <h2>Onde cada sessão é uma aventura</h2>
+    </div>
+
+    <div class="conteudo">
+        <div class="coluna">
+            <h2>Compra Realizada com Sucesso!</h2>
+
+            <div style="text-align: left; margin: 20px;">
+                <p><strong>Filme:</strong> {{ filme }}</p>
+                <p><strong>Poltrona:</strong> {{ poltrona }}</p>
+
+                <p><strong>Lanches comprados:</strong></p>
+                {% if lanches %}
+                    <ul>
+                        {% for l in lanches %}
+                            <li>{{ l }}</li>
+                        {% endfor %}
+                    </ul>
+                {% else %}
+                    <p>Nenhum lanche comprado.</p>
+                {% endif %}
+            </div>
+
+            <br>
+            <a href="/">Voltar ao Início</a>
+        </div>
+    </div>
+</body>
+</html>
