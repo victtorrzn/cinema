@@ -25,14 +25,28 @@
         </div>
         <div class="col2">
             <p>Logar</p>
-            <form action="/logar" method="post">
-                <label>login:</label><br>
-                <input type="text" name="login"><br>
-                <label>senha:</label><br>
-                <input type="password" name="senha"><br>
-                <button type="submit">entrar</button>
+             <div id="meuModal" class="modal-overlay">
+            <div class="modal-conteudo">
+                <span id="btnFechar" class="fechar" onclick="fechar()">&times;</span>
+                <h2>Acesso Restrito</h2>
+                <form>
+                    <p>
+                        <label>Usuário:</label>
+                        <input onchange="mudou()" type="text" id="inputnome" placeholder="Digite seu usuário">
+
+                    </p>
+                    <a id="msgalerta"></a>
+                    <p>
+                        <label>Senha:</label>
+                        <input type="password" placeholder="Digite sua senha" required>
+                    </p>
+                    <button type="submit">Entrar</button>
+                </form>
+            </div>
+        </div>
             </form>
         </div>
     </div>
+<script src="/static/js/modaljs.js"></script>
 </body>
 </html>
